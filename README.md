@@ -83,7 +83,7 @@ I finished the Machine Learning Specialization by DeepLearning.AI and I am now l
 | [Super Mario Game](https://github.com/Ubaidashraf5/Super-Mario-Game) | x86 Assembly | 2D Super Mario game showing low-level graphics and memory handling |
 | [BuzzBomber Game](https://github.com/Ubaidashraf5/BuzzBomber-game) | C++ | 2D game with game loop, collision detection and scoring system |
 | [Asian Star Law Firm](https://github.com/Ubaidashraf5/Asian-Star-Law-Firm) | HTML | Business website for a law firm |
-| Hospital Management System | - | Private repository |
+
 
 ---
 

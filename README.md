@@ -105,8 +105,7 @@ I finished the Machine Learning Specialization by DeepLearning.AI and I am now l
 <details open>
 <summary><b>GDGoC FAST Islamabad</b></summary>
 <br>
-
-- Operations Officer and Event Member
+- Events Team Member
 - Organized **Promptopia 2.0** and **Parwaz-e-Takhayul**
 - Venue & Crew Execution (VCE) Head for **CodeCraft** at **NASCON '26**
 
@@ -116,7 +115,7 @@ I finished the Machine Learning Specialization by DeepLearning.AI and I am now l
 <summary><b>FAST Computing Society (FCS)</b></summary>
 <br>
 
-- Operations Officer
+- Deputy Secretary Marketing & PR
 
 </details>
 

@@ -79,7 +79,7 @@ I finished the Machine Learning Specialization by DeepLearning.AI and I am now l
 | [UniVerse](https://github.com/Mitul-Dial/UniVerse) | Desktop App | Universe desktop application |
 | [Sonic Classic Heroes](https://github.com/Ubaidashraf5/Sonic-Classic-Heroes) | C++ | Sonic-themed 2D game |
 | [AI City Simulation](https://github.com/Ubaidashraf5/AI-Project-City-Simulation) | Python | AI-based city layout and routing project |
-| [ChalBaar Cricket](https://github.com/Ubaidashraf5/ChalBaar-Cricket) | JavaScript | Cricket-themed interactive web project |
+| [ChalBaar Cricket](https://github.com/Ubaidashraf5/ChalBaar-Cricket) | JavaScript & Python| Cricket-themed interactive web and ML Project |
 | [Super Mario Game](https://github.com/Ubaidashraf5/Super-Mario-Game) | x86 Assembly | 2D Super Mario game showing low-level graphics and memory handling |
 | [BuzzBomber Game](https://github.com/Ubaidashraf5/BuzzBomber-game) | C++ | 2D game with game loop, collision detection and scoring system |
 | [Asian Star Law Firm](https://github.com/Ubaidashraf5/Asian-Star-Law-Firm) | HTML | Business website for a law firm |
